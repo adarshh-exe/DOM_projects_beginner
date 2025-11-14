@@ -1,0 +1,56 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html,body{
+    height: 100%;
+    width: 100%;
+    background-color: #111;
+    position: relative;
+}
+
+h1{
+    color: antiquewhite;
+    position: absolute;
+    top: 150px;
+    left: 28%;
+}
+
+h2{
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    color: cornflowerblue;
+    transform: translate(-50%,-100%);
+    font-size: 3.5rem;
+}
+#btncnt{
+    margin-top: 30px;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translateX(-45%);
+}
+button{
+    padding: 18px 25px;
+    margin-right: 20px;
+    border: none;
+    border-radius: 15px;
+    cursor: pointer;
+}
+#bt1{
+    transition: all 0.34s ease;
+}
+#bt1:hover{
+    background-color: rgb(40, 62, 142);
+    color: whitesmoke;
+}
+#bt2{
+    transition: all 0.34s ease;
+}
+#bt2:hover{
+    background-color: rgb(142, 40, 40);
+    color: whitesmoke; 
+}
